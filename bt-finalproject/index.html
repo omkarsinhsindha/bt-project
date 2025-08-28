@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bites - Restaurant</title>
+    <!-- bootstrap css -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <!-- css -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- font font-awesome cdn -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="fas fa-utensils"></i>Bites</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#reviews">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#blog">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacts">Contacts</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <div class="cart-icon me-3">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <button class="btn btn-reserve">Reserve Table</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu" style="margin-top: 80px;">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Our Regular Menu Pack</h2>
+            </div>
+
+            <!-- menu filter -->
+
+
+            <div class="menu-filter text-center">
+                <a href="javascriptvoid(0)" class="btn filter-btn active" data-bs-toggle="tab"
+                    data-bs-target="#all">Special Foods</a>
+                <a href="javascriptvoid(0)" class="btn filter-btn" data-bs-toggle="tab"
+                    data-bs-target="#Maxican">Mexican</a>
+                <a href="javascriptvoid(0)" class="btn filter-btn" data-bs-toggle="tab"
+                    data-bs-target="Italian">Italian</a>
+                <a href="javascriptvoid(0)" class="btn filter-btn" data-bs-toggle="tab"
+                    data-bs-target="#Japanese">Japanese</a>
+                <a href="javascriptvoid(0)" class="btn filter-btn" data-bs-toggle="tab"
+                    data-bs-target="#Drinks">Drinks</a>
+                <a href="javascriptvoid(0)" class="btn filter-btn" data-bs-toggle="tab"
+                    data-bs-target="#Lunch">Lunch</a>
+
+            </div>
+
+            <!-- Menu Items -->
+
+            <div class="tab-content">
+                <div class="row">
+                    <!-- Pasta -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="menu-card">
+                            <img src="img/pasta.jpeg" class="img-fluid" alt="Pasta">
+                            <div class="card-body">
+                                <h5 class="menu-title">Pasta</h5>
+                                <div class="star-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="menu-description">Pasta is a type of food typically made from an unleavened
+                                    dough.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$35.00</span>
+                                    <button class="btn btn-add-cart">Add To Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- French Fries -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="menu-card">
+                            <img src="img/french-frice.jpeg" class="img-fluid" alt="French Fries">
+                            <div class="card-body">
+                                <h5 class="menu-title">French Fries</h5>
+                                <div class="star-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <p class="menu-description">Pasta is a type of food typically made from an unleavened
+                                    dough.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$55.00</span>
+                                    <button class="btn btn-add-cart">Add To Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- manchurian -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="menu-card">
+                            <img src="img/Manchurian.jpeg" class="img-fluid" alt="Manchurian">
+                            <div class="card-body">
+                                <h5 class="menu-title">Manchurian</h5>
+                                <div class="star-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <p class="menu-description">Pasta is a type of food typically made from an unleavened
+                                    dough.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$35.00</span>
+                                    <button class="btn btn-add-cart">Add To Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chinese Bhel -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="menu-card">
+                            <img src="img/chinese bhel.jpeg" class="img-fluid" alt="chinese Bhel">
+                            <div class="card-body">
+                                <h5 class="menu-title">Chinese Bhel</h5>
+                                <div class="star-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="menu-description">Pasta is a type of food typically made from an unleavened
+                                    dough.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$35.00</span>
+                                    <button class="btn btn-add-cart">Add To Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <!-- kasta curry -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+
+                        <div class="menu-card">
+                            <img src="img/kasta curry.jpeg" class="img-fluid" alt="kasta curry">
+                            <div class="card-body">
+                                <h5 class="menu-title">Kasta Curry</h5>
+                                <div class="star-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="menu-description">Pasta is a type of food typically made from an unleavened
+                                    dough.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$35.00</span>
+                                    <button class="btn btn-add-cart">Add To Cart</button>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+
+                    <!-- French Fries -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="menu-card">
+                            <img src="img/french-frice.jpeg" class="img-fluid" alt="French Fries">
+                            <div class="card-body">
+                                <h5 class="menu-title">French Fries</h5>
+                                <div class="star-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <p class="menu-description">Pasta is a type of food typically made from an unleavened
+                                    dough.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$55.00</span>
+                                    <button class="btn btn-add-cart">Add To Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- manchurian -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="menu-card">
+                            <img src="img/Manchurian.jpeg" class="img-fluid" alt="Manchurian">
+                            <div class="card-body">
+                                <h5 class="menu-title">Manchurian</h5>
+                                <div class="star-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <p class="menu-description">Pasta is a type of food typically made from an unleavened
+                                    dough.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$35.00</span>
+                                    <button class="btn btn-add-cart">Add To Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chinese Bhel -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="menu-card">
+                            <img src="img/chinese bhel.jpeg" class="img-fluid" alt="chinese Bhel">
+                            <div class="card-body">
+                                <h5 class="menu-title">Chinese Bhel</h5>
+                                <div class="star-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="menu-description">Pasta is a type of food typically made from an unleavened
+                                    dough.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$35.00</span>
+                                    <button class="btn btn-add-cart">Add To Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+
+
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6>Subscribe Our Newsletter</h6>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control newsletter-input" placeholder="Enter Your Email">
+                        <button class="btn newsletter-btn" type="button">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6>Service</h6>
+                    <a href="#">Online Order</a>
+                    <a href="#">Pre-Reservation</a>
+                    <a href="#">24/7 Services</a>
+                    <a href="#">Foods Pack</a>
+                    <a href="#">Super Chefs</a>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6>Quick Links</h6>
+                    <a href="#">Menu</a>
+                    <a href="#">Reviews</a>
+                    <a href="#">Blogs</a>
+                    <a href="#">Reserve Table</a>
+                    <a href="#">Order Foods</a>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6>About</h6>
+                    <a href="#">Our Story</a>
+                    <a href="#">Benefits</a>
+                    <a href="#">Career</a>
+                    <a href="#">Our Chefs</a>
+                </div>
+            </div>
+
+            <div class="row mt-3">
+                <div class="col-lg-3">
+                    <h6>Help</h6>
+                    <a href="#">Contact</a>
+                    <a href="#">Support</a>
+                    <a href="#">FAQ</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
